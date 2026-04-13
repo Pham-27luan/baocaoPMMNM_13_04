@@ -1,0 +1,40 @@
+.nss-summary-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+	gap: 16px;
+	margin: 20px 0 24px;
+}
+
+.nss-summary-card {
+	background: #ffffff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+	padding: 16px;
+}
+
+.nss-summary-label {
+	color: #50575e;
+	display: block;
+	font-size: 12px;
+	letter-spacing: 0.04em;
+	margin-bottom: 8px;
+	text-transform: uppercase;
+}
+
+.nss-summary-value {
+	color: #1d2327;
+	display: block;
+	font-size: 22px;
+	line-height: 1.3;
+}
+
+.nss-table td,
+.nss-table th {
+	vertical-align: top;
+}
+
+.nss-table td:nth-child(4),
+.nss-table td:nth-child(5) {
+	white-space: nowrap;
+}
